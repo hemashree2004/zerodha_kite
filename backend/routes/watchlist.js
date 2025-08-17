@@ -1,9 +1,10 @@
-import express from 'express'
-import { save, view } from '../controllers/watchlistController.js';
+import express from 'express';
+import { save, view, createBasket } from '../controllers/watchlistController.js';
 
-const listRouter = express.Router();
+const router = express.Router();
 
-listRouter.post('/save',save)
-listRouter.get('/view',view)
+router.post('/save', save);
+router.get('/view', view);
+router.post('/:userId/basket', createBasket); // New route
 
-export default listRouter;
+export default router;

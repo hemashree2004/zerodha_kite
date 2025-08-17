@@ -8,7 +8,7 @@ import StockChart from './StockChart';
 import { jwtDecode } from 'jwt-decode';
 import axios from 'axios';
 import OrderModal from './OrderModel';
-import Dashboard from '../pages/Dashboard';
+// import Dashboard from '../pages/Dashboard';
 import { userContext } from '../context/userContext';
 
 
